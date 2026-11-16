@@ -7,5 +7,5 @@
 
 ![Диаграмма контекста системы](/diagrams/system-context.png)
 
-Следующий этап: [ключевые сценарии](3-key-scenarios.md)
-Предыдущий этап: [архитектурные драйверы](1-architectural-drivers.md)
+- Следующий этап: [ключевые сценарии](3-key-scenarios.md)
+- Предыдущий этап: [архитектурные драйверы](1-architectural-drivers.md)
