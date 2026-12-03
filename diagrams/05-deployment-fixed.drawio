@@ -1,0 +1,115 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="deployment-prod" name="Развёртывание — production">
+    <mxGraphModel dx="2049" dy="1219" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1120" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="prod" parent="1" style="rounded=0;arcSize=10;whiteSpace=wrap;html=1;strokeWidth=3;dashed=1;dashPattern=8 5;verticalAlign=top;align=left;spacingTop=14;spacingLeft=18;fontSize=20;fontStyle=1;container=1;collapsible=0;fillColor=default;fontColor=#333333;strokeColor=#666666;" value="Среда развёртывания" vertex="1">
+          <mxGeometry height="890" width="1370" x="280" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="rtlb" parent="prod" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#174A78;strokeColor=#123B61;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=16;fontStyle=1;spacing=8;" value="Балансировщик&lt;br&gt;WebSocket" vertex="1">
+          <mxGeometry height="80" width="246.40287769784172" x="59.13669064748201" y="117" as="geometry" />
+        </mxCell>
+        <mxCell id="apilb" parent="prod" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#174A78;strokeColor=#123B61;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=16;fontStyle=1;spacing=8;" value="Балансировщик API" vertex="1">
+          <mxGeometry height="80" width="246.40287769784172" x="59.13669064748201" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="gwcluster" parent="prod" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EDF4FA;strokeColor=#9DB2C7;strokeWidth=1.5;verticalAlign=top;align=left;spacingTop=12;spacingLeft=12;fontSize=16;fontStyle=1;fontColor=#29445F;container=1;collapsible=0;" value="Кластер Realtime Gateway" vertex="1">
+          <mxGeometry height="165" width="551.9424460431654" x="413.9568345323741" y="74.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gw1" parent="gwcluster" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2F78B7;strokeColor=#1F5E95;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=15;fontStyle=1;spacing=8;" value="Realtime Gateway 1&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;WebSocket-соединения&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70.82926829268293" width="226.69064748201438" x="24.640287769784173" y="62.78048780487805" as="geometry" />
+        </mxCell>
+        <mxCell id="gw2" parent="gwcluster" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2F78B7;strokeColor=#1F5E95;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=15;fontStyle=1;spacing=8;" value="Realtime Gateway 2&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;WebSocket-соединения&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70.82926829268293" width="226.69064748201438" x="300.6115107913669" y="62.78048780487805" as="geometry" />
+        </mxCell>
+        <mxCell id="appcluster" parent="prod" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EDF4FA;strokeColor=#9DB2C7;strokeWidth=1.5;verticalAlign=top;align=left;spacingTop=12;spacingLeft=12;fontSize=16;fontStyle=1;fontColor=#29445F;container=1;collapsible=0;" value="Кластер приложения" vertex="1">
+          <mxGeometry height="215" width="551.9424460431654" x="413.9568345323741" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="app1" parent="appcluster" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2F78B7;strokeColor=#1F5E95;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=15;fontStyle=1;spacing=8;" value="Модульный монолит 1&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;Бизнес-логика&lt;/span&gt;" vertex="1">
+          <mxGeometry height="92" width="226.69064748201438" x="24.640287769784173" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="app2" parent="appcluster" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2F78B7;strokeColor=#1F5E95;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=15;fontStyle=1;spacing=8;" value="Модульный монолит 2&lt;br&gt;&lt;span style=&quot;font-size: 12px; font-weight: 400;&quot;&gt;Бизнес-логика&lt;/span&gt;" vertex="1">
+          <mxGeometry height="92" width="226.69064748201438" x="300.6115107913669" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="dbcluster" parent="prod" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EDF4FA;strokeColor=#9DB2C7;strokeWidth=1.5;verticalAlign=top;align=left;spacingTop=12;spacingLeft=12;fontSize=16;fontStyle=1;fontColor=#29445F;container=1;collapsible=0;" value="Кластер баз данных" vertex="1">
+          <mxGeometry height="235" width="522.3741007194244" x="49.280575539568346" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="primary" parent="dbcluster" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#276B68;strokeColor=#1B514E;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=15;fontStyle=1;spacing=8;" value="PostgreSQL&lt;br&gt;Prime&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;Основная БД&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="211.90647482014387" x="24.64028776978417" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="standby" parent="dbcluster" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#548A86;strokeColor=#3E716D;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=15;fontStyle=1;spacing=8;" value="PostgreSQL&lt;br&gt;Standby&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;Реплика&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="211.90647482014387" x="285.82733812949635" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="k9P-05yG8oU1AM4dPyqd-2" edge="1" parent="dbcluster" source="standby" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;" target="primary" value="">
+          <mxGeometry relative="1" x="0.0621" as="geometry">
+            <Array as="points">
+              <mxPoint x="391.82" y="190" />
+              <mxPoint x="130.72" y="190" />
+            </Array>
+            <mxPoint x="755.7194244604316" y="-10" as="sourcePoint" />
+            <mxPoint x="400.71942446043164" y="55" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k9P-05yG8oU1AM4dPyqd-3" connectable="0" parent="k9P-05yG8oU1AM4dPyqd-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;" value="Смена при отказе" vertex="1">
+          <mxGeometry relative="1" x="-0.2489" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="brokercluster" parent="prod" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EDF4FA;strokeColor=#9DB2C7;strokeWidth=1.5;verticalAlign=top;align=left;spacingTop=12;spacingLeft=12;fontSize=16;fontStyle=1;fontColor=#29445F;container=1;collapsible=0;" value="Кластер брокера сообщений" vertex="1">
+          <mxGeometry height="165" width="433.66906474820144" x="834.9980575539569" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="broker" parent="brokercluster" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#174A78;strokeColor=#123B61;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=16;fontStyle=1;spacing=8;" value="Message broker&lt;br&gt;&lt;span style=&quot;font-size:12px;font-weight:normal&quot;&gt;Доставка событий аукциона&lt;/span&gt;" vertex="1">
+          <mxGeometry height="75" width="384.3884892086331" x="24.640287769784173" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="online" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7E91A4;strokeWidth=1.5;fontColor=#2D4054;fontSize=15;fontStyle=1;spacing=8;" value="Онлайн-участник" vertex="1">
+          <mxGeometry height="95" width="215" x="25" y="229.5" as="geometry" />
+        </mxCell>
+        <mxCell id="clerk" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7E91A4;strokeWidth=1.5;fontColor=#2D4054;fontSize=15;fontStyle=1;spacing=8;" value="Клерк" vertex="1">
+          <mxGeometry height="95" width="215" x="25" y="482.5" as="geometry" />
+        </mxCell>
+        <mxCell id="e_online_rtlb" edge="1" parent="1" source="online" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;" target="rtlb" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_clerk_apilb" edge="1" parent="1" source="clerk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;" target="apilb" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rtlb_gw" edge="1" parent="1" source="rtlb" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;" target="gwcluster" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gw_api" edge="1" parent="1" source="gwcluster" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;" target="apilb" value="">
+          <mxGeometry relative="1" x="0.4753" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="465" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_api_app" edge="1" parent="1" source="apilb" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;" target="appcluster" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_app_db" edge="1" parent="1" source="appcluster" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;" target="dbcluster" value="">
+          <mxGeometry relative="1" x="-0.0714" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="697.5" />
+              <mxPoint x="595" y="697.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_app_broker" edge="1" parent="1" source="appcluster" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;" target="brokercluster" value="Публикация событий из Outbox">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_broker_gw" edge="1" parent="1" source="brokercluster" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;exitX=0.863;exitY=0;entryX=1;entryY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="gwcluster" value="События принятых&lt;br&gt;&amp;nbsp;ставок">
+          <mxGeometry relative="1" x="-0.2308" as="geometry">
+            <Array as="points">
+              <mxPoint x="1490" y="750" />
+              <mxPoint x="1490" y="277" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_replication" edge="1" parent="1" source="primary" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#52677D;strokeWidth=2;fontSize=13;fontColor=#34495E;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="standby" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

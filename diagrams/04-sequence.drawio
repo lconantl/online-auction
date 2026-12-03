@@ -1,0 +1,172 @@
+<mxfile host="Electron">
+  <diagram name="Корректность конкурентных ставок" id="0">
+    <mxGraphModel dx="1992" dy="1013" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p0" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=none;fontColor=#FFFFFF;fontSize=19;spacing=8;" value="Участник A" vertex="1">
+          <mxGeometry height="55" width="200" x="22" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=none;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="122" y="95" as="sourcePoint" />
+            <mxPoint x="122" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=none;fontColor=#FFFFFF;fontSize=19;spacing=8;" value="Участник B" vertex="1">
+          <mxGeometry height="55" width="200" x="247" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=none;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="347" y="95" as="sourcePoint" />
+            <mxPoint x="347" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=none;fontColor=#FFFFFF;fontSize=19;spacing=8;" value="Монолит A" vertex="1">
+          <mxGeometry height="55" width="200" x="477" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=none;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="577" y="95" as="sourcePoint" />
+            <mxPoint x="577" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=none;fontColor=#FFFFFF;fontSize=19;spacing=8;" value="Монолит B" vertex="1">
+          <mxGeometry height="55" width="200" x="702" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=none;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="802" y="95" as="sourcePoint" />
+            <mxPoint x="802" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=none;fontColor=#FFFFFF;fontSize=19;spacing=8;" value="База данных" vertex="1">
+          <mxGeometry height="55" width="200" x="927" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=none;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1027" y="95" as="sourcePoint" />
+            <mxPoint x="1027" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p5" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=none;fontColor=#FFFFFF;fontSize=19;spacing=8;" value="Outbox worker" vertex="1">
+          <mxGeometry height="55" width="200" x="1152" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=none;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1252" y="95" as="sourcePoint" />
+            <mxPoint x="1252" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=none;fontColor=#FFFFFF;fontSize=19;spacing=8;" value="Realtime Gateway" vertex="1">
+          <mxGeometry height="55" width="200" x="1377" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=none;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1477" y="95" as="sourcePoint" />
+            <mxPoint x="1477" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="initial" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FA;strokeColor=#B9CBDD;fontColor=#25374B;fontSize=18;spacing=10;" value="Текущая цена 9 000, обе ставки: 10 000" vertex="1">
+          <mxGeometry height="40" width="500" x="52" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;" value="Ставка A">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="122" y="180" as="sourcePoint" />
+            <mxPoint x="577" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;" value="Ставка B">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="347" y="210" as="sourcePoint" />
+            <mxPoint x="802" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;" value="BEGIN, блокировка лота">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="577" y="255" as="sourcePoint" />
+            <mxPoint x="1027" y="255" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;" value="BEGIN, ожидание блокировки">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="802" y="300" as="sourcePoint" />
+            <mxPoint x="1027" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="Актуальное состояние">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1027" y="337" as="sourcePoint" />
+            <mxPoint x="577" y="337" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;" value="Запись ставки, цены и Outbox">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="577" y="410" as="sourcePoint" />
+            <mxPoint x="1027" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;" value="COMMIT">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="577" y="450" as="sourcePoint" />
+            <mxPoint x="1027" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="Сохранено">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1027" y="485" as="sourcePoint" />
+            <mxPoint x="577" y="485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="Ставка принята">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="577" y="520" as="sourcePoint" />
+            <mxPoint x="122" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="Блокировка получена, новая цена">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1027" y="555" as="sourcePoint" />
+            <mxPoint x="802" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;" value="ROLLBACK">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="802" y="595" as="sourcePoint" />
+            <mxPoint x="1027" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="Ставка отклонена">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="802" y="635" as="sourcePoint" />
+            <mxPoint x="347" y="635" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;" value="Чтение Outbox">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1252" y="675" as="sourcePoint" />
+            <mxPoint x="1027" y="675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;dashed=1;" value="Событие">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1027" y="710" as="sourcePoint" />
+            <mxPoint x="1252" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" style="html=1;strokeColor=#62778C;strokeWidth=2;endArrow=block;fontSize=16;labelBackgroundColor=#FFFFFF;" value="Через брокер">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1252" y="745" as="sourcePoint" />
+            <mxPoint x="1477" y="745" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="check" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FA;strokeColor=#B9CBDD;fontColor=#25374B;fontSize=18;spacing=10;" value="Проверка цены и лимита" vertex="1">
+          <mxGeometry height="40" width="390" x="357" y="351" as="geometry" />
+        </mxCell>
+        <mxCell id="result" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FA;strokeColor=#B9CBDD;fontColor=#25374B;fontSize=18;spacing=10;" value="Клиенты получают новую цену и лидера" vertex="1">
+          <mxGeometry height="35" width="490" x="1077" y="785" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

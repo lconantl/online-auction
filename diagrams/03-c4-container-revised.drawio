@@ -1,0 +1,87 @@
+<mxfile host="Electron">
+  <diagram name="C4 — контейнерная архитектура" id="0">
+    <mxGraphModel dx="2396" dy="1219" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="clientApp" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#5FA2E6;strokeColor=#3F7FC0;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=20;spacing=8;" value="&lt;b&gt;Клиентское приложение&lt;/b&gt;&lt;br&gt;[Container]" vertex="1">
+          <mxGeometry height="82" width="280" x="680" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="gateway" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#5FA2E6;strokeColor=#3F7FC0;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=19;spacing=8;" value="&lt;b&gt;Realtime Gateway&lt;/b&gt;&lt;br&gt;[Container]&lt;br&gt;WebSocket, доставка обновлений" vertex="1">
+          <mxGeometry height="82" width="360" x="640" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="trade" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#D8E7F7;strokeColor=#7AA6D8;strokeWidth=1.5;fontColor=#1F2937;fontSize=16;spacing=8;" value="&lt;b&gt;Торги&lt;/b&gt;&lt;br&gt;[Component]&lt;br&gt;Обработка ставок" vertex="1">
+          <mxGeometry height="82" width="240" x="400" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="finance" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#D8E7F7;strokeColor=#7AA6D8;strokeWidth=1.5;fontColor=#1F2937;fontSize=16;spacing=8;" value="&lt;b&gt;Финансы&lt;/b&gt;&lt;br&gt;[Component]&lt;br&gt;Резервирование лимитов" vertex="1">
+          <mxGeometry height="82" width="240" x="680" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="participants" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#D8E7F7;strokeColor=#7AA6D8;strokeWidth=1.5;fontColor=#1F2937;fontSize=16;spacing=8;" value="&lt;b&gt;Участники&lt;/b&gt;&lt;br&gt;[Component]&lt;br&gt;Допуск и верификация" vertex="1">
+          <mxGeometry height="82" width="240" x="960" y="477" as="geometry" />
+        </mxCell>
+        <mxCell id="catalog" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#D8E7F7;strokeColor=#7AA6D8;strokeWidth=1.5;fontColor=#1F2937;fontSize=16;spacing=8;" value="&lt;b&gt;Каталог&lt;/b&gt;&lt;br&gt;[Component]&lt;br&gt;Аукционы и лоты" vertex="1">
+          <mxGeometry height="82" width="240" x="400" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#D8E7F7;strokeColor=#7AA6D8;strokeWidth=1.5;fontColor=#1F2937;fontSize=16;spacing=8;" value="&lt;b&gt;Аудит&lt;/b&gt;&lt;br&gt;[Component]&lt;br&gt;Журнал операций" vertex="1">
+          <mxGeometry height="82" width="255" x="680" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="reputation" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#D8E7F7;strokeColor=#7AA6D8;strokeWidth=1.5;fontColor=#1F2937;fontSize=16;spacing=8;" value="&lt;b&gt;Репутация&lt;/b&gt;&lt;br&gt;[Component]&lt;br&gt;Индекс добросовестности" vertex="1">
+          <mxGeometry height="82" width="240" x="960" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#5FA2E6;strokeColor=#3F7FC0;strokeWidth=1.5;fontColor=#FFFFFF;fontSize=18;spacing=8;" value="&lt;b&gt;PostgreSQL&lt;/b&gt;&lt;br&gt;[Container]" vertex="1">
+          <mxGeometry height="120" width="175" x="732.5" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="video" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E5E7EB;strokeColor=#9CA3AF;strokeWidth=1.5;fontColor=#1F2937;fontSize=17;spacing=8;" value="&lt;b&gt;Видеопровайдер&lt;/b&gt;&lt;br&gt;[External Software System]" vertex="1">
+          <mxGeometry height="82" width="240" x="1000" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E5E7EB;strokeColor=#9CA3AF;strokeWidth=1.5;fontColor=#1F2937;fontSize=17;spacing=8;" value="&lt;b&gt;Платёжный провайдер&lt;/b&gt;&lt;br&gt;[External Software System]" vertex="1">
+          <mxGeometry height="82" width="240" x="1320" y="477" as="geometry" />
+        </mxCell>
+        <mxCell id="identity" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#E5E7EB;strokeColor=#9CA3AF;strokeWidth=1.5;fontColor=#1F2937;fontSize=17;spacing=8;" value="&lt;b&gt;Провайдер верификации&lt;/b&gt;&lt;br&gt;[External Software System]" vertex="1">
+          <mxGeometry height="82" width="240" x="1320" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="quO5MJzci0g_3G6cU953-1" edge="1" parent="1" source="clientApp" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="video" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="460" as="sourcePoint" />
+            <mxPoint x="830" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="quO5MJzci0g_3G6cU953-2" edge="1" parent="1" source="clientApp" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="gateway" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="460" as="sourcePoint" />
+            <mxPoint x="830" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="quO5MJzci0g_3G6cU953-3" edge="1" parent="1" source="gateway" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="770" y="450" as="sourcePoint" />
+            <mxPoint x="820" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Модульный монолит" c4Type="ContainerScopeBoundary" c4Application="Container" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="quO5MJzci0g_3G6cU953-4">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="320" width="880" x="360" y="440" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="quO5MJzci0g_3G6cU953-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="db" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="820" y="760" as="sourcePoint" />
+            <mxPoint x="960" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="quO5MJzci0g_3G6cU953-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="payment" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1240" y="520" as="sourcePoint" />
+            <mxPoint x="1090" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="quO5MJzci0g_3G6cU953-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="identity" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1240" y="640" as="sourcePoint" />
+            <mxPoint x="1350" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
