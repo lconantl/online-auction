@@ -5,7 +5,7 @@
 а официальное название проекта "Платформа гибридных аукционных торгов".
 
 - Автор: Глухарев Степан ПС-41
-- [Ссылка на презентацию](https://docs.google.com/presentation/d/1oIe8fRQeojZlyKD6lvr1VEIi-FNLqPAFco3DMT-ZNps/edit?usp=sharing)
+- [Ссылка на презентацию](slides.pdf)
 
 ### Постановка задачи
 
